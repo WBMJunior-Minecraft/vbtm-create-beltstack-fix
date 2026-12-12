@@ -19,4 +19,8 @@ What this jar does:
 Nothing is removed from the world; pieces keep travelling as normal belt items. Identical jar on client and server.
 
 Build: `gradle build` (ModDevGradle 2.0, Java 21) with Create 6.0.10 and its bundled Flywheel/Ponder/Registrate jars
-dropped into `libs/` (git-ignored). MIT.
+dropped into `libs/` (git-ignored).
+
+## License
+
+LGPL-3.0-only. See [LICENSE.md](LICENSE.md) and [COPYING](COPYING). By Wesley and Claude.
